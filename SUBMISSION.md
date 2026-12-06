@@ -3,7 +3,7 @@
 **Candidate Name**: `Kanak Pravin Sonare`  
 **College**: `VIT Bhopal University`  
 **Roll Number**: `23BAI11369`  
-**Repository URL**: `https://github.com/Aryabardhansinghchauhan/AEGIS-AI`  
+**Repository URL**: `https://github.com/sonarekanak1-ks2005/AEGIS-AI.git`  
 **Frozen Commit SHA**: `
 Full SHA: 347dfe4d74ed1c18e1f804ac049e9c474876fc67
 Short SHA: 347dfe4`
